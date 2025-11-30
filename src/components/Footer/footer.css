@@ -1,0 +1,107 @@
+/* footer */
+#footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 25px 22px;
+}
+
+/* footerCol1 */
+.footerCol1{
+    padding-right: 20%;
+}
+
+.footerCol1 h1{
+    font-size: 35px;
+}
+
+.footerCol1 p{
+    font-size: 18px;
+    font-weight: 100;
+    line-height: 25px;
+    margin-top: 25px;
+    color: #444;
+}
+
+/* footerIconsDiv */
+.footerIconsDiv{
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-top: 25px;
+}
+
+/* footerCirlceIcon */
+.footerCirlceIcon1{
+    background-color: #2C385F;
+}
+.footerCirlceIcon2{
+    background-color: rgb(222, 0, 0);
+}
+.footerCirlceIcon3{
+    background-color: skyblue;
+}
+.footerCirlceIcon4{
+    background-color: rgb(222, 0, 0);
+}
+
+/* footerCirlceIcon */
+.footerCirlceIcon{
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+/* footerCol2 */
+.footerCol3 h2 , .footerCol2 h2{
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.footerCol2 ul li{
+    list-style: none;
+    cursor: pointer;
+    font-size: 18px;
+    color: #444;
+    font-weight: 100;
+}
+
+.footerCol2 ul{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* footerListContainer */
+.footerListContainer{
+    margin-top: 38px;
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+/* foterCol3 */
+.footerCol3 ul{
+    margin-top: 38px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.footerCol3 ul li{
+    list-style: none;
+    color: #444;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 18px;
+    font-weight: 100;
+}
+
+/* footerImagesContainer */
+.footerImagesContainer img{
+    width: 250px;
+}

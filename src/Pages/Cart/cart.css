@@ -1,0 +1,181 @@
+/* cartSection */
+.cartSection{
+    padding: 20px 40px;
+}
+
+.cartSection h1{
+    text-align: center;
+    font-size: 30px;
+    font-weight: 200;
+    text-transform: uppercase;
+}
+
+/* cartFields */
+.cartFields{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* bagAndWishList */
+.bagAndWishList{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.bagAndWishList p{
+    text-decoration: underline;
+    cursor: pointer;
+    color: #555;
+}
+
+.cartFields button{
+    text-transform: uppercase;
+    cursor: pointer;
+    padding: 10px 12px;
+    font-size: 14px;
+    outline: none;
+}
+
+/* continueShopping */
+#continueShopping{
+    border: 2px solid #000;
+    background-color: inherit;
+}
+
+/* checkOutBtn */
+.checkOutBtn{
+    border: 2px solid #000;
+    background-color: #000;
+    color: #fff;
+    text-transform: uppercase;
+    cursor: pointer;
+    padding: 10px 12px;
+    font-size: 14px;
+    outline: none;
+}
+
+/* cartParent */
+.cartParent{
+    padding: 25px 0px;
+    display: flex;
+}
+
+/* cartContainer */
+.cartContainer{
+    flex: 8;
+}
+
+/* cartData */
+.cartData{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    align-items: center;
+    border-bottom: 1px solid #dadada;
+    padding: 12px 0px;
+}
+
+/* cartDataContext */
+.cartDataContext{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* cartColor */
+.cartColor{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+}
+
+.cartPara span{
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.cartPara{
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: 100;
+    color: #555;
+}
+
+.cartData img{
+    width: 180px;
+}
+
+/* quantityDiv */
+.quantityDiv{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.quantityDiv button{
+    background-color: inherit;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+/* cartPriceDiv */
+.cartPriceDiv{
+    margin-top: 30px;
+    font-size: 35px;
+    font-weight: 100;
+}
+
+/* summaryContainer */
+.summaryContainer{
+    border: 1px solid #dadada;
+    padding: 25px 22px;
+    border-radius: 15px;
+    flex: 2.4;
+    height: max-content;
+}
+
+.summaryContainer h2{
+    font-size: 30px;
+    font-weight: 200;
+    text-transform: uppercase;
+}
+
+/* summaryDetails */
+.summaryDetails{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* summaryDiv */
+.summaryDiv{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.totalDiv{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.totalDiv p{
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.summaryDiv p{
+    font-size: 16px;
+    font-weight: 100;
+    color: #555;
+}
+
+.summaryContainer button{
+    margin-top: 30px;
+    width: 100%;
+}

@@ -1,0 +1,54 @@
+/* newsLetterContainer */
+.newsLetterContainer {
+    background-color: #fcf5f5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    height: 60vh;
+}
+
+.newsLetterContainer h1 {
+    font-size: 4.3vw;
+}
+
+.newsLetterContainer p {
+    font-size: 24px;
+    font-weight: lighter;
+    color: #333;
+    letter-spacing: 2px;
+}
+
+/* newsLetterSearchBox */
+.newsLetterSearchBox {
+    display: flex;
+    align-items: center;
+    border: 1px solid #dadada;
+}
+
+.newsLetterSearchBox input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    padding: 0px 22px;
+    height: 45px;
+    width: 600px;
+}
+
+.newsLetterSearchBox input::placeholder {
+    color: #888;
+    font-size: 14px;
+}
+
+/* shareBtn */
+#shareBtn {
+    background-color: teal;
+    border: none;
+    outline: none;
+    color: #fff;
+    cursor: pointer;
+    height: 45px;
+    padding: 0px 28px;
+}

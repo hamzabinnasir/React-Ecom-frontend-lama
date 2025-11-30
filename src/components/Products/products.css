@@ -1,0 +1,10 @@
+/* productsContainer */
+.productsContainer{
+    width: 100%;
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 12px;
+    padding: 50px 22px;
+}
+

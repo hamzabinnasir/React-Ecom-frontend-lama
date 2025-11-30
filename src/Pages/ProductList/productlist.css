@@ -1,0 +1,34 @@
+/* filterProductSection */
+.filterProductSection{
+    padding: 22px 32px;
+}
+
+.filterProductSection h1{
+    font-size: 35px;
+}
+
+/* filterProductsContainer */
+.filterProductsContainer{
+    margin-top: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* filterProduct */
+.filterProduct{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.filterProduct h2{
+    font-size: 22px;
+    font-weight: 500;
+}
+
+/* select */
+.select{
+    padding: 14px;
+    font-size: 14px;
+}
